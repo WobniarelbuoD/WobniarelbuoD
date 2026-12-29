@@ -1,116 +1,109 @@
 <h1 align="center">Hi, I'm Lukas 👋</h1>
-<h3 align="center">Software Developer • Integrations • APIs • Problem Solving</h3>
+<h3 align="center">Software & Integration Engineer • Backend Development • REST APIs</h3>
 
 <p align="center">
-  I enjoy figuring out unfamiliar systems, tracing difficult bugs, building integrations,
-  and turning vague technical problems into working solutions.
+  I enjoy understanding unfamiliar systems, investigating complex technical problems,
+  and turning business requirements into practical engineering solutions.
 </p>
 
 ---
 
 ### 👨‍💻 About me
 
-- 💻 I have **3+ years of professional software development experience**, plus a broader background in IT support, hardware repair and technical troubleshooting.
+- 💻 I have **3+ years in commercial software development roles**, alongside a broader background in technical support, hardware diagnostics and repair.
 
-- 🔌 A large part of my professional experience has involved **APIs, integrations, debugging, data mapping and maintaining existing production systems**.
+- 🔌 My professional experience includes **backend development, API integrations, data transformation, enterprise applications and legacy software modernization**.
 
-- 🧩 I have worked with very different environments, including **HCL Domino, Java, JavaScript, LotusScript, Drupal, PostgreSQL and hotel booking infrastructure**.
+- 🔍 I enjoy investigating difficult technical problems, understanding existing code and finding solutions within technical constraints.
 
-- 🔍 One of my strongest skills is getting productive in **unfamiliar technical systems**. Most of the professional stacks I have worked with were new to me when I joined.
+- 🎓 I'm currently pursuing a **Professional Bachelor's degree in Software Systems at Vilniaus kolegija (VIKO)**.
 
-- 🛠️ I enjoy digging into problems: reading existing code, checking logs and data, forming a hypothesis, testing it and working toward the root cause.
+- 🤖 I use AI as a productivity, research and development tool, while independently evaluating, understanding and verifying its output.
 
-- 🎓 I am currently studying **Software Systems at Vilniaus kolegija (VIKO)**, including OOP with C++.
+- 🔧 Outside software development, I enjoy computer hardware, electronics, technical repair and experimenting with new technologies.
 
-- 🤖 I use AI as a development and problem-solving tool, but I treat generated solutions as something to understand, test and verify rather than blindly trust.
-
-- 🔧 Outside software, I have a long-standing interest in computer hardware and repair. I have worked professionally repairing computers, phones and Apple devices, and I still build and modify hardware projects for fun.
-
-- 📫 Reach me at **lukas.mickevicius97@gmail.com**
-
-- 💼 LinkedIn: [linkedin.com/in/lukas-mickevicius97](https://www.linkedin.com/in/lukas-mickevicius97/)
-
----
-
-### 🔨 What I've worked with
-
-**Languages**
-
-JavaScript • Java • PHP • SQL • LotusScript • Formula Language • HTML • CSS
-
-**Development & Integration**
-
-REST APIs • HTTP • JSON • XML • Webhooks • Git • API Integrations • Debugging • Data Mapping
-
-**Databases**
-
-PostgreSQL • MySQL • pgAdmin
-
-**Web & Platforms**
-
-React • Material UI • Drupal • HCL Domino • XPages
-
-**Systems & Tools**
-
-Linux • Docker • WSL • Postman
-
-**Currently learning**
-
-C++ • Object-Oriented Programming
+- 🌍 Based in Vilnius, Lithuania. Fluent in English, with previous experience living and working in the United Kingdom.
 
 ---
 
 ### 🚀 Professional highlights
 
-- Built and maintained **REST API integrations** for customer systems on an enterprise SaaS platform.
+- Designed a **reusable, configuration-driven API integration solution** adopted across multiple commercial integrations.
 
-- Designed an internal **configurable API/webhook integration system** that could receive variable payloads, structure incoming data and expose field mappings for support teams.
+- Developed REST endpoints, backend processing routines and automated data exchange workflows for enterprise applications.
 
-- Worked around limitations in a legacy **Java 7 / HCL Domino** environment, including API compatibility and communication between Java and LotusScript components.
+- Modernized legacy enterprise software by migrating **LotusScript business logic into Java**.
 
-- Debugged difficult production issues across application code, integrations, databases and external systems.
+- Worked with authentication, authorization, access controls, configurable logging, exception handling and integration retries.
 
-- Worked with **PostgreSQL, APIs, provider systems and production troubleshooting** in hotel booking infrastructure.
+- Investigated complex production issues involving APIs, application code, databases and external systems.
 
-- Maintained and configured client-facing **Drupal CMS** systems.
+- Developed business applications involving document management, financial assessment, approval and digital signing workflows.
+
+- Worked with PostgreSQL, provider APIs and production troubleshooting within hotel booking infrastructure.
+
+- Collaborated with developers, support teams and business stakeholders to understand requirements, resolve problems and verify solutions.
 
 ---
 
-### 🧪 Projects
+### 🛠️ Technical skills
 
-You can find my public projects here:
+**Programming languages**
 
-👉 [github.com/WobniarelbuoD?tab=repositories](https://github.com/WobniarelbuoD?tab=repositories)
+Java • JavaScript • PHP • SQL • LotusScript • Formula Language • HTML • CSS
 
-Some examples include:
+**Backend & Integration**
 
-- **React / Material UI SPA** — routing, interactive components and small utilities
-- **PHP / MySQL applications** — CRUD, authentication and APIs
-- **Java console application**
-- Various smaller experiments and learning projects
+REST APIs • HTTP • JSON • XML • Webhooks • Data Mapping • Authentication • Authorization • Error Handling
 
-I also enjoy hardware projects. One of my favourites involved repurposing a laptop LCD panel, connecting it through a compatible controller and eventually integrating the display directly into a desktop PC case.
+**Databases**
+
+PostgreSQL • MySQL • Document-oriented databases • pgAdmin
+
+**Frameworks & Platforms**
+
+HCL Domino • XPages • React • Material UI • Drupal
+
+**Systems & Development Tools**
+
+Git • Linux • Windows • Docker • WSL • Postman
+
+**Currently learning**
+
+C++ • Linux Shell Scripting • Modern Backend Technologies
+
+---
+
+### 🧪 Selected projects
+
+| Project | Description |
+|---|---|
+| [Hotel California](https://github.com/WobniarelbuoD/Hotel-California) | Java console-based hotel management application featuring room management, guest registration, pricing and reporting. |
+| [React & Material UI](https://github.com/WobniarelbuoD/mui_not_mu) | Multi-page React application with routing, interactive components and utilities. |
+| [Filmas](https://github.com/WobniarelbuoD/Filmas) | API-driven movie browser with asynchronous requests and pagination. |
+| [Square Bouncer](https://github.com/WobniarelbuoD/Square_Bouncer) | JavaScript Canvas experiment featuring animation and boundary collision. |
+| [Kvadratas Zaidimas](https://github.com/WobniarelbuoD/Kvadratas_Zaidimas) | Interactive browser game with timers, scoring, rounds and audiovisual feedback. |
+| [HTML to JavaScript](https://github.com/WobniarelbuoD/HTML-to-js) | Archive of my early programming coursework and independent experiments from 2022. |
+
+My public repositories primarily contain personal projects, learning exercises and technical experiments. My commercial software development work is proprietary.
+
+---
+
+### 🔧 Beyond software
+
+One of my favourite hardware projects involved repurposing a laptop LCD panel, connecting it to a compatible controller and integrating the display directly into a desktop PC case.
+
+Whether I'm working with software or hardware, I enjoy understanding how things work and finding ways to make them work better.
 
 ---
 
 ### 🤝 Connect with me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/lukas-mickevicius97/" target="blank">
-<img align="center"
-     src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-     alt="Lukas Mickevičius LinkedIn"
-     height="30"
-     width="40" />
-</a>
-</p>
+I'm open to local and international opportunities in software engineering, systems integration, application engineering and technical problem-solving.
 
----
+- 📫 **Email:** lukas.mickevicius97@gmail.com
+- 💼 **LinkedIn:** [Lukas Mickevičius](https://www.linkedin.com/in/lukas-mickevicius97/)
 
-### 📊 GitHub
-
-<p>
-<img align="center"
-     src="https://github-readme-stats.vercel.app/api/top-langs?username=wobniarelbuod&show_icons=true&locale=en&layout=compact"
-     alt="Most used languages" />
+<p align="center">
+  <i>Always curious. Always learning. Always looking for a better solution.</i>
 </p>
